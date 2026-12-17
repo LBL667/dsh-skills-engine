@@ -1,0 +1,4 @@
+# dsh-skills-engine bundle patch: mounts only this plugin, no config.
+- insert:
+    - id: dsh-skills-engine
+      name: 'dsh-skills-engine'

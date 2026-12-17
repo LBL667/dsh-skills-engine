@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skills",
+    "description": "A Skill button beside the composer Image button: search, pin and insert installed skills; Add more skills imports folders / .zip / .md; My skills manages custom skills. Managed skills live in ~/.dsh/技能 and load only when explicitly referenced (picked from the dropdown or /name). Native skills are untouched."
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="技能">
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="#EEF2FF"/>
+  <rect x="6" y="6" width="52" height="52" rx="14" fill="none" stroke="#6366F1" stroke-width="2.5"/>
+  <path d="M29 15c.9 8 4.6 11.7 12.6 12.6C33.6 28.5 29.9 32.2 29 40.2 28.1 32.2 24.4 28.5 16.4 27.6 24.4 26.7 28.1 23 29 15Z" fill="#6366F1"/>
+  <path d="M44 35.5c.4 3.6 2 5.2 5.6 5.6-3.6.4-5.2 2-5.6 5.6-.4-3.6-2-5.2-5.6-5.6 3.6-.4 5.2-2 5.6-5.6Z" fill="#A5B4FC"/>
+  <circle cx="43.5" cy="18" r="2.6" fill="#C7D2FE"/>
+</svg>
