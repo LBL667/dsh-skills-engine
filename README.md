@@ -4,6 +4,13 @@ Managed skills for DSH: a **Skill** button beside the composer with a searchable
 
 在 DSH 输入框的「图片」按钮右侧增加一个同款玻璃质感的 **「技能」** 按钮，用来管理你自己的自定义技能。
 
+![Skill dropdown beside the composer](assets/screenshot-dropdown.png)
+
+![My Skills manager](assets/screenshot-my-skills.png)
+
+![Import skill](assets/screenshot-import.png)
+
+
 ## Install / 安装
 
 - 从 npm（发布后）：`dsh plugin add dsh-skills-engine`
